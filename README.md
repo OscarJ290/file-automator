@@ -9,7 +9,7 @@ Built by **Oscar J. Villa García** · [ojviga@gmail.com](mailto:ojviga@gmail.co
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/oscarjvilla290/file-automator.git
+git clone https://github.com/oscarj290/file-automator.git
 cd file-automator
 
 # Preview without moving anything
