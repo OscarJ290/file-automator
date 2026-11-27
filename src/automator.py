@@ -90,9 +90,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="File Automator")
     parser.add_argument("source", help="Directory to organize")
     parser.add_argument("--dry-run", action="store_true")
-    parser.add_argument("--clean-empty", action="store_true")
     args = parser.parse_args()
     report = organize(args.source, dry_run=args.dry_run)
     out_dir = Path(__file__).parent.parent / "output"
     save_report(report, out_dir)
-    print(f"\n✅ Done! {report['moved'].get('total', 0)} files organized.")
+    print(f"\nDone. {report['moved'].get('total', 0)} files organized.")
