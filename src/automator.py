@@ -1,7 +1,7 @@
 """
 File Automator - Portfolio Project
 Author: Oscar J. Villa García
-Description: Organizes, renames, and cleans files in a directory based on configurable rules.
+Description: Sorts the files at the first level of a folder into category folders by extension, moves duplicates to _Duplicates and writes a JSON report. Rules are fixed in the code.
 """
 
 import os, shutil, logging, hashlib, json, argparse
