@@ -8,6 +8,8 @@ Built by **Oscar J. Villa García**.
 
 **This tool moves your files.** It has no undo option. Always run it with `--dry-run` first and review the output before running it for real.
 
+Hidden and system files are moved too. On Windows this includes desktop.ini, which controls how a folder is displayed, so a folder such as Downloads can lose its custom name or icon. Review the dry run output for files like these before running it for real.
+
 ## Quick Start
 
 ```bash
